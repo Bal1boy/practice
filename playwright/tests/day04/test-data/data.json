@@ -1,0 +1,31 @@
+[
+  {
+    "numberlist": [
+      2,
+      4,
+      6
+    ],
+    "delimiter": "-",
+    "expected": "2-4-6",
+    "description": "Alapeset kötőjellel"
+  },
+  {
+    "numberlist": [
+      0,
+      -1,
+      6623,
+      1
+    ],
+    "delimiter": "#",
+    "expected": "0#-1#6623#1",
+    "description": "Negatív és nagy számok kettőskereszttel"
+  },
+  {
+    "numberlist": [
+      2
+    ],
+    "delimiter": ".",
+    "expected": "2",
+    "description": "Egyelemű lista (nincs összefűzés)"
+  }
+]
